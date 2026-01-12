@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessment Scorecard</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f2f4f7;
+            font-family: "Inter", "Roboto", "Helvetica Neue", Arial, sans-serif;
+            color: #000000;
+            font-size: 17px;
+            /* padding: 24px; */
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        img {
+            display: block;
+            border: 0;
+            max-width: 100%;
+        }
+
+        .container {
+            width: 600px;
+            max-width: 100%;
+            /* background-color: #f4f6f8; */
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .content {
+            padding: 30px;
+            line-height: 24px;
+        }
+
+        .content p {
+            margin: 0 0 12px;
+            font-weight: 500;
+            text-align: left;
+        }
+
+        .title {
+            color: rgb(16, 111, 71);
+            font-size: 22px;
+            font-weight: 600;
+            text-align: center;
+            margin: 18px 0;
+        }
+
+        .divider {
+            border-top: 1px solid #ccc7c7;
+            margin: 18px 0;
+        }
+
+
+        .footer {
+            background-color: #1f2d2d;
+            color: #ffffff;
+            font-size: 11px;
+            line-height: 16px;
+            padding: 15px;
+            text-align: center;
+            font-weight: 400;
+        }
+
+        @media screen and (max-width: 600px) {
+            .content {
+                padding: 20px;
+            }
+
+            .score-row td {
+                display: block;
+                width: 100%;
+                text-align: left;
+            }
+
+            .stars {
+                text-align: left;
+                margin-top: 4px;
+            }
+
+            .score-flex {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 8px 0;
+            }
+
+            .score-text {
+                font-weight: 600;
+                font-size: 16px;
+            }
+
+            .stars {
+                display: flex;
+                gap: 4px;
+            }
+
+            .stars img {
+                width: 22px;
+                height: 22px;
+            }
+
+            @media screen and (max-width: 600px) {
+                .score-flex {
+                    flex-direction: column;
+                    align-items: flex-start;
+                }
+
+                .stars {
+                    margin-top: 4px;
+                }
+            }
+
+
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <table width="100%" bgcolor="#f2f4f7" cellpadding="0" cellspacing="0">
+        <tr>
+            <td align="center" style="padding:20px 0;">
+
+                <table class="container" cellpadding="0" cellspacing="0">
+
+                    <!-- LOGO -->
+                    <tr>
+                        <td align="center" style="padding:20px;">
+                            <img src="logo.jpeg" width="170" alt="myTutorHub">
+                        </td>
+                    </tr>
+
+                    <!-- HERO IMAGE -->
+                    <tr>
+                        <td>
+                            <img src="image.PNG" alt="Your Assessment Scorecard">
+                        </td>
+                    </tr>
+
+                    <!-- MAIN CONTENT -->
+                    <tr>
+                        <td class="content">
+
+                            <p style="text-align: center;">
+                                Thank you for attending our demo session with myTutorHub. We hope you found it
+                                insightful and beneficial.
+                            </p>
+
+                            <p style="text-align: center;">
+                                We're committed to providing high-quality Quranic education tailored to your needs. Here
+                                is the result of your assessment form
+                            </p>
+
+                            <div class="divider"></div>
+
+                            <div class="title">Your Assessment Scorecard</div>
+
+                            <!-- feedback form -->
+                            <div style="margin-bottom:20px; padding:15px; background:#f6f8fa; border-radius:8px;">
+                                <div style="font-weight:600; margin-bottom:8px;">Give Feedback</div>
+
+                                <select id="questionSelect" style="width:100%; padding:8px; margin-bottom:10px;">
+                                </select>
+
+                                <div id="ratingStars" style="display:flex; gap:8px; margin-bottom:10px;">
+                                </div>
+
+                                <button id="submitFeedback"
+                                    style="padding:8px 16px; background:#106f47; color:white; border:none; border-radius:6px; cursor:pointer;">
+                                    Save Rating
+                                </button>
+                            </div>
+
+                            <!-- feedback -->
+                            <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse: collapse;">
+                                <!-- row 1 -->
+                                <tr>
+                                    <td style="width:70%; font-weight:600; font-size:16px; padding:8px 0;">
+                                        Ability to differentiate between two similar letters.
+                                    </td>
+                                    <td style="width:30%; padding:8px 0;">
+                                        <div style="display:flex; justify-content:flex-end; gap:4px;">
+                                            <img src="star-gold.png" width="26" height="26">
+                                            <img src="star-gold.png" width="24" height="24">
+                                            <img src="star-grey.png" width="24" height="24">
+                                            <img src="star-grey.png" width="24" height="24">
+                                            <img src="star-grey.png" width="24" height="24">
+                                        </div>
+                                    </td>
+                                </tr>
+
+                                <!-- row 2 -->
+                                <tr>
+                                    <td style="width:70%; font-weight:600; font-size:16px; padding:8px 0;">
+                                        Ability to comprehend what each sign indicates
+                                    </td>
+                                    <td style="width:30%; padding:8px 0;">
+                                        <div style="display:flex; justify-content:flex-end; gap:4px;">
+                                            <img src="star-gold.png" width="24" height="24">
+                                            <img src="star-gold.png" width="24" height="24">
+                                            <img src="star-grey.png" width="24" height="24">
+                                            <img src="star-grey.png" width="24" height="24">
+                                            <img src="star-grey.png" width="24" height="24">
+                                        </div>
+                                    </td>
+                                </tr>
+
+                                <!-- row 3 -->
+                                <tr>
+                                    <td style="width:70%; font-weight:600; font-size:16px; padding:8px 0;">
+                                        Student has reasonable reading fluency
+                                    </td>
+                                    <td style="width:30%; padding:8px 0;">
+                                        <div style="display:flex; justify-content:flex-end; gap:4px;">
+                                            <img src="star-gold.png" width="24" height="24">
+                                            <img src="star-gold.png" width="24" height="24">
+                                            <img src="star-grey.png" width="24" height="24">
+                                            <img src="star-grey.png" width="24" height="24">
+                                            <img src="star-grey.png" width="24" height="24">
+                                        </div>
+                                    </td>
+                                </tr>
+
+                                <!-- row 4 -->
+                                <tr>
+                                    <td style="width:70%; font-weight:600; font-size:16px; padding:8px 0;">
+                                        Student has good pronunciation and pace
+                                    </td>
+                                    <td style="width:30%; padding:8px 0;">
+                                        <div style="display:flex; justify-content:flex-end; gap:4px;">
+                                            <img src="star-gold.png" width="24" height="24">
+                                            <img src="star-gold.png" width="24" height="24">
+                                            <img src="star-grey.png" width="24" height="24">
+                                            <img src="star-grey.png" width="24" height="24">
+                                            <img src="star-grey.png" width="24" height="24">
+                                        </div>
+                                    </td>
+                                </tr>
+
+                            </table>
+
+
+
+
+
+                            <p style="margin-top:6px;">
+                                <strong>Recommendations:</strong>
+                                Student knows most of the letters and might only need a quick review on some of them.
+                                However, he still needs to study the rest of the beginners' level before proceeding
+                                further.
+                            </p>
+
+                            <div class="divider"></div>
+
+                            <p style="text-align:center;">
+                                This scorecard provides a snapshot of your current abilities. Our tutors will use this
+                                information to tailor a personalized learning plan to help you improve in each area.
+                            </p>
+
+                            <div class="title">Next Steps</div>
+
+                            <p style="text-align:center;">
+                                To continue your journey with us, we invite you to schedule a follow-up consultation.
+                                During this session, we'll discuss your scorecard in detail and create a customized
+                                learning path to achieve your goals. You can contact us to schedule your consultation.
+                            </p>
+
+                        </td>
+                    </tr>
+
+                    <!-- FOOTER -->
+                    <tr>
+                        <td class="footer">
+                            You are receiving this email because you attended a demo session with myTutorHub. If you no
+                            longer wish to receive these emails, you can unsubscribe here. Our mailing address is:
+                            [print address]
+                        </td>
+                    </tr>
+
+                </table>
+
+            </td>
+        </tr>
+    </table>
+
+    <script>
+        const feedbacks = [
+            { statement: "Ability to differentiate between two similar letters.", count: 2 },
+            { statement: "Ability to comprehend what each sign indicates", count: 3 },
+            { statement: "Student has reasonable reading fluency", count: 4 },
+            { statement: "Student has good pronunciation and pace", count: 1 },
+        ];
+
+        const feedbackTable = document.querySelector('.content table');
+        const questionSelect = document.getElementById("questionSelect");
+        const ratingStars = document.getElementById("ratingStars");
+        const submitBtn = document.getElementById("submitFeedback");
+
+        let selectedRating = 0;
+
+        // qs dropdown
+        feedbacks.forEach((f, i) => {
+            const opt = document.createElement("option");
+            opt.value = i;
+            opt.textContent = f.statement;
+            questionSelect.appendChild(opt);
+        });
+
+        // rating stars
+        function renderRatingStars() {
+            ratingStars.innerHTML = "";
+            for (let i = 1; i <= 5; i++) {
+                const img = document.createElement("img");
+                img.src = i <= selectedRating ? "star-gold.png" : "star-grey.png";
+                img.width = 26;
+                img.style.cursor = "pointer";
+                img.onclick = () => {
+                    selectedRating = i;
+                    renderRatingStars();
+                };
+                ratingStars.appendChild(img);
+            }
+        }
+        renderRatingStars();
+
+        // feedback table
+        function renderTable() {
+            feedbackTable.innerHTML = "";
+            feedbacks.forEach(fb => {
+                const row = document.createElement("tr");
+
+                const td1 = document.createElement("td");
+                td1.style.width = "70%";
+                td1.style.fontWeight = "600";
+                td1.style.padding = "8px 0";
+                td1.textContent = fb.statement;
+
+                const td2 = document.createElement("td");
+                td2.style.width = "30%";
+                td2.style.padding = "8px 0";
+
+                const div = document.createElement("div");
+                div.style.display = "flex";
+                div.style.justifyContent = "flex-end";
+                div.style.gap = "4px";
+
+                for (let i = 1; i <= 5; i++) {
+                    const star = document.createElement("img");
+                    star.src = i <= fb.count ? "star-gold.png" : "star-grey.png";
+                    star.width = 24;
+                    div.appendChild(star);
+                }
+
+                td2.appendChild(div);
+                row.appendChild(td1);
+                row.appendChild(td2);
+                feedbackTable.appendChild(row);
+            });
+        }
+
+        renderTable();
+
+        // ratinngs
+
+        submitBtn.onclick = () => {
+            const index = questionSelect.value;
+            if (selectedRating === 0) {
+                alert("Please select a star rating");
+                return;
+            }
+            feedbacks[index].count = selectedRating;
+            selectedRating = 0;
+            renderRatingStars();
+            renderTable();
+        };
+    </script>
+
+
+
+</body>
+
+</html>
